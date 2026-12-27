@@ -1,7 +1,7 @@
 # Thac
 **Software developer · Singapore · Open to full-time roles**
 
-[View my portfolio](https://thac-fyi.netlify.app) · [hello@thac.fyi](mailto:hello@thac.fyi)
+[View my portfolio](https://thac.fyi) · [hello@thac.fyi](mailto:hello@thac.fyi)
 
 I build tools for communities I’m part of. Running a volleyball tournament led me to build a shared draft board. Co-founding DoubleG Studio got me working on everything from Discord permissions to multiplayer game rules.
 
